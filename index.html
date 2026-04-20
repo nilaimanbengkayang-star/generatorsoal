@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Quiz Generator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>🚀 AI Quiz Generator</h1>
+        <p>Tempel materi lo di bawah untuk bikin soal otomatis.</p>
+        
+        <textarea id="inputMateri" placeholder="Contoh: Masukkan teks berita, materi sekolah, atau artikel di sini..."></textarea>
+        
+        <div class="controls">
+            <label for="jumlahSoal">Jumlah Soal:</label>
+            <select id="jumlahSoal">
+                <option value="3">3 Soal</option>
+                <option value="5">5 Soal</option>
+                <option value="10">10 Soal</option>
+            </select>
+        </div>
+
+        <button id="btnGenerate">Generate Soal Sekarang ✨</button>
+
+        <div id="loading" class="hidden">
+            <div class="spinner"></div>
+            <p>Lagi mikir keras... tunggu bentar ya!</p>
+        </div>
+
+        <div id="quizContainer"></div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
